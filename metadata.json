@@ -1,0 +1,5 @@
+{
+  "name": "T3 Chat Clone",
+  "description": "A high-fidelity clone of the T3 Chat interface, a versatile AI assistant application. It features a responsive design, theme switching (including light, dark, and 'boring' modes), and a real-time chat powered by the Gemini API.",
+  "requestFramePermissions": []
+}
