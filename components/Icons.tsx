@@ -57,11 +57,18 @@ export const MoonIcon: React.FC<IconProps> = (props) => (
     </svg>
 );
 
-export const BrainIcon: React.FC<IconProps> = (props) => (
-     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-brain size-4" {...props}>
-        <circle fill="currentColor" cx="13.5" cy="6.5" r=".5"></circle><circle fill="currentColor" cx="17.5" cy="10.5" r=".5"></circle><circle fill="currentColor" cx="6.5" cy="12.5" r=".5"></circle><path d="M20.63,14.48c.85-.98,1.37-2.25,1.37-3.64-.03-4.83-4.53-8.84-9.99-8.84-1.36,0-2.66,.27-3.84,.77"></path><path d="M4.86,5.02c-1.77,1.81-2.86,4.27-2.86,6.98,0,5.5,4.5,10,10,10,.93,0,1.65-.75,1.65-1.69,0-.44-.18-.83-.44-1.12-.29-.29-.44-.65-.44-1.12-.02-.91,.71-1.65,1.61-1.67,.02,0,.04,0,.06,0h1.95"></path><path d="M2,2L22,22"></path>
-    </svg>
-);
+export const BoringModeIcon: React.FC<IconProps & { isBoring: boolean }> = ({ isBoring, ...props }) => {
+    return (
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-brain size-4" {...props}>
+            <circle fill="currentColor" cx="13.5" cy="6.5" r=".5"></circle>
+            <circle fill="currentColor" cx="17.5" cy="10.5" r=".5"></circle>
+            <circle fill="currentColor" cx="6.5" cy="12.5" r=".5"></circle>
+            <path d="M20.63,14.48c.85-.98,1.37-2.25,1.37-3.64-.03-4.83-4.53-8.84-9.99-8.84-1.36,0-2.66,.27-3.84,.77"></path>
+            <path d="M4.86,5.02c-1.77,1.81-2.86,4.27-2.86,6.98,0,5.5,4.5,10,10,10,.93,0,1.65-.75,1.65-1.69,0-.44-.18-.83-.44-1.12-.29-.29-.44-.65-.44-1.12-.02-.91,.71-1.65,1.61-1.67,.02,0,.04,0,.06,0h1.95"></path>
+            <path d="M2 2 22 22" className={`strikethrough-path ${isBoring ? 'strikethrough-path-active' : ''}`}></path>
+        </svg>
+    )
+};
 
 export const ArrowUpIcon: React.FC<IconProps> = (props) => (
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-arrow-up" {...props}>
